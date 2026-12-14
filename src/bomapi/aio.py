@@ -18,7 +18,7 @@ from .data_structures import (
 )
 from .exceptions import ResultError, ResultNotFound
 
-API_BASE_URL = "https://api.weather.bom.gov.au/v1"
+API_BASE_URL = "https://api.bom.gov.au/apikey/v1"
 
 
 async def _make_request(url_path: str, *, params: Mapping[str, str] = None):
